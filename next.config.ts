@@ -5,9 +5,8 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  // Uncomment and set this if your repo is not at root (e.g., username.github.io/repo-name)
-  // basePath: '/autonomous-operator',
-  // assetPrefix: '/autonomous-operator/',
+  basePath: '/flytbase-assignment',
+  assetPrefix: '/flytbase-assignment/',
 };
 
 export default nextConfig;
