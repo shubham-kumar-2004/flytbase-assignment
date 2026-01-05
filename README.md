@@ -5,7 +5,7 @@
 
 ## 🔗 Links
 
-- **Live Demo:** (https://shubham.work/flytbase-assignment/)  
+- **Live Demo:** [Deployment](https://shubham.work/flytbase-assignment/)  
 - **Figma Design:** [File](https://www.figma.com/design/QlHdHUbEFg53zWi24RC6RI/Flytbase-Assignment?node-id=0-1&t=UVAyTdK2XaWtRSK7-1)  
 - **Role Applied:** AI Product Design Intern  
 
