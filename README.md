@@ -1,36 +1,271 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FlytBase AI Product Design Assignment  
+### AI-Native Operator Experience for Autonomous Security Systems
 
-## Getting Started
+---
 
-First, run the development server:
+## 🔗 Links
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Live Demo:** https://<your-deployment-url>  
+- **Figma Design:** https://figma.com/file/<your-figma-link>  
+- **Repository:** This GitHub repo  
+- **Role Applied:** AI Product Design Intern  
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📌 Overview
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project explores how a human operator supervises an autonomous drone security system during a real intrusion scenario.
 
-## Learn More
+The objective was **not** to design another monitoring dashboard, but to rethink how decisions happen when AI systems act faster than humans and stakes are high.
 
-To learn more about Next.js, take a look at the following resources:
+The outcome is a **state-driven, AI-native operator experience** that prioritizes decision clarity, trust in autonomy, and guaranteed evidence capture.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧠 Scenario Context
 
-## Deploy on Vercel
+- **Time:** 2:34 AM  
+- **Location:** Luxury car dealership  
+- **Assets at risk:** ~$8M inventory  
+- **Trigger:** Motion sensors + CCTV  
+- **System response:** Autonomous drones auto-launch  
+- **Human role:** One operator supervising multiple sites  
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+By the time the operator is alerted, the system is already active.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The experience assumes **AI is the first responder**.  
+The human acts as a **supervisor and decision-maker**, not a controller.
+
+---
+
+## 🎯 Core Problem
+
+Traditional security interfaces are built for *monitoring*.
+
+Autonomous systems require interfaces built for *judgment under pressure*.
+
+### Key challenges
+- Operators have <60 seconds to assess reality
+- Multiple autonomous subsystems act in parallel
+- Raw telemetry increases cognitive load
+- Evidence capture cannot depend on human attention
+
+The problem is not lack of information.  
+The problem is **too much information at the wrong time**.
+
+---
+
+## 🧩 Design Goals
+
+The experience was designed to:
+
+1. Reduce cognitive load during the first critical seconds  
+2. Make AI behavior understandable, not opaque  
+3. Enable intent-level control instead of asset-level micromanagement  
+4. Preserve human override at all times  
+5. Guarantee legally valid evidence automatically  
+
+---
+
+## 🧱 Design Principles
+
+### 1. AI acts first, human supervises  
+Autonomous execution is the default state.
+
+### 2. State-driven interface  
+The UI adapts based on system state, not fixed layouts.
+
+### 3. Intent > Assets  
+Operators command outcomes, not individual drones.
+
+### 4. Fewer interactions > More information  
+Every interaction was questioned and reduced.
+
+### 5. Trust through clarity  
+AI explains actions in plain language, not raw telemetry.
+
+### 6. Evidence is inevitable  
+Evidence capture is guaranteed by the system.
+
+---
+
+## 🔄 Experience Flow
+
+### State 1 — Active Intrusion (Assessment)
+
+**Operator goal:**  
+Confirm threat legitimacy and decide whether to intervene.
+
+**UI characteristics**
+- Single dominant live feed
+- Clear AI assertion  
+  `2 intruders detected — intrusion confirmed`
+- Visual bounding boxes without model noise
+- System health indicators (link, recording, evidence secure)
+
+**Intentionally hidden**
+- Drone IDs
+- Flight telemetry
+- Tactical maps
+- Historical timelines
+
+Clarity is prioritized over completeness.
+
+---
+
+### State 2 — Autonomous Containment
+
+**System state:**  
+Intrusion confirmed. AI executing containment strategy.
+
+**UI expands to show**
+- Tactical view
+- Drone deployment status
+- Live incident timeline
+- AI narration of intent
+
+Example:
+> "Intruders moving toward north exit. Interceptor drone en route."
+
+**Operator controls (intent-level)**
+- Dispatch security team  
+- Notify police (share live feed)  
+- Pause or override autonomous behavior  
+
+The operator approves or vetoes outcomes, not drone paths.
+
+---
+
+### State 3 — Evidence Capture (Parallel)
+
+Evidence capture runs continuously in the background.
+
+**System guarantees**
+- Automatic video, GPS, and timestamp logging
+- Chain of custody maintained
+- Evidence status always visible (`Recording / Secure`)
+- Incident cannot be resolved if evidence is incomplete
+
+**Operator role**
+- Optional tagging of critical moments
+- No manual recording or file handling
+
+Evidence is intentionally boring and reliable.
+
+---
+
+## ⚠️ Critical Moments (Deep Dive)
+
+### Moment 1 — First 15 Seconds
+
+- **Mental state:** High alert, zero tolerance for ambiguity  
+- **AI behavior:** Drones already launched, intrusion validated  
+- **Human decision:** Let system proceed or pause execution  
+
+Trust is established here.
+
+---
+
+### Moment 2 — Perimeter Interception
+
+- AI predicts escape vector
+- Interceptor drone deployed automatically
+- Operator updated in plain language
+
+Example:
+> "North exit interception in 8 seconds."
+
+No action required unless behavior changes.
+
+---
+
+### Moment 3 — Evidence Flagging
+
+- AI records continuously
+- Operator can flag moments with one action
+- AI auto-flags high-value frames (faces, tools, vehicles)
+
+---
+
+## 🧑‍⚖️ Human Override & Safety
+
+At any moment, the operator can:
+- Pause autonomous actions
+- Override drone behavior
+- Escalate or de-escalate response
+
+Human authority is always present, but rarely required.
+
+---
+
+## 🔍 UX Research Summary
+
+Research was grounded in:
+- Security operator workflows
+- Autonomous system supervision patterns
+- Cognitive load principles in high-stress environments
+
+### Key insights
+- Operators need decisions, not data
+- Early moments require certainty, not exploration
+- Autonomous intent must be explicit
+- Evidence anxiety increases cognitive load
+- Trust improves when AI explains actions proactively
+
+These insights informed the state-driven UI, progressive disclosure, and intent-level control model.
+
+---
+
+## 🤖 AI in My Process
+
+AI was used as a design partner to:
+- Explore interaction models rapidly
+- Stress-test assumptions
+- Remove unnecessary UI
+- Shift focus from screens to decisions
+
+The result is a leaner, more confident system.
+
+---
+
+## 🧪 What This Prototype Demonstrates
+
+- AI-first interaction thinking  
+- Production-minded UX decisions  
+- Builder mindset (working frontend + deployment)  
+- Comfort designing with autonomous systems  
+
+---
+
+## 🔮 Future Exploration
+
+- Voice-based supervisory commands
+- Multi-site incident summarization
+- Trust calibration over time
+- AI-generated post-incident narratives
+
+---
+
+## ✅ Conclusion
+
+Autonomous systems don't need better dashboards.
+
+They need interfaces that:
+- act before humans
+- explain themselves clearly
+- disappear when unnecessary
+- reappear only when judgment is required
+
+This project explores that balance.
+
+---
+
+## 📬 Submission Notes
+
+This repository includes:
+- A working frontend prototype
+- A deployed experience
+- Full UX and design rationale
+- Figma source file
+
+Happy to walk through decisions or iterate further.
